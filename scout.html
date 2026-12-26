@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Impano | Talent Map</title>
+  <meta name="description" content="Federation view of grassroots basketball talent across Rwanda's provinces: filter, shortlist and export prospects.">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Impano">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Sidebar">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="38" height="38"><div><strong>Impano</strong><small>Basketball talent passport</small></div></a>
+    <div>
+      <p class="side-label">Menu</p>
+      <nav class="side-nav" aria-label="Main">
+        <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+        <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+        <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+        <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+        <a href="scout.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent Map</span></a>
+        <a href="account.html" data-hub-link><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><path d="M13 10 21 5v5h-6"/><path d="M9 14h.01"/></svg><span>Coaches</span></a>
+        <a href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Why Impano</span></a>
+      </nav>
+    </div>
+    <div class="side-spacer"></div>
+    <div class="side-promo" data-guest-only>
+      <strong>Get seen.</strong>
+      <p>Create your free Player Passport and run the Impano Combine.</p>
+      <a class="btn" href="passport.html">Create passport</a>
+    </div>
+    <a class="side-user" href="account.html" data-hub-link>
+      <span class="avatar" data-user-initials>?</span>
+      <div><strong data-user-name>Guest player</strong><small data-user-sub>Sign in to book coaches</small></div>
+    </a>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <a href="index.html" aria-label="Home"><img class="topbar-mark" src="assets/favicon.svg" alt="" width="36" height="36"></a>
+      <div class="topbar-title">
+        <h1>Talent Map</h1>
+        <p>Find prospects in every province.</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="chip chip-streak" title="Days in a row you've trained"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-6.3-4-8-.3 2.2-1.4 3.6-3 4 .5-3.3-1-6.5-4-9 0 4-5 6.5-5 13 0 4.2 4 7 9 7z"/></svg><b data-streak>1</b><span>day streak</span></span>
+        <a class="avatar" href="account.html" data-hub-link data-user-initials aria-label="Your account">?</a>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="demo-banner">
+        <span class="dashboard-pill">Demo data</span>
+        <p>This is the view a federation gets once clubs, schools and coaches register players. The players below are sample profiles. Rankings use <strong>coach-verified</strong> scores only. What players claim themselves is shown next to it, so exaggerated records stand out. Tap any player to verify them at a tryout.</p>
+      </div>
+
+      <div class="grid">
+        <section class="widget span-3 kpi"><span class="label">Players registered</span><strong id="kpiPlayers">0</strong><small id="kpiPlayersSub">&nbsp;</small></section>
+        <section class="widget span-3 kpi"><span class="label">Girls</span><strong id="kpiGirls">0%</strong><small id="kpiGirlsSub">&nbsp;</small></section>
+        <section class="widget span-3 kpi"><span class="label">Districts reached</span><strong id="kpiDistricts">0</strong><small>of Rwanda's 30 districts</small></section>
+        <section class="widget span-3 kpi"><span class="label">Average verified score</span><strong id="kpiScore">0</strong><small id="kpiScoreSub">&nbsp;</small></section>
+      </div>
+
+      <div class="grid">
+        <section class="widget span-5">
+          <div class="widget-head"><div><h2>Players by province</h2><p>Tap a province to filter the list.</p></div></div>
+          <div id="provinceMap" class="province-map"></div>
+        </section>
+        <section class="widget span-7">
+          <div class="widget-head"><div><h2>Talent pipeline</h2><p>Players by age group, with girls shown in orange.</p></div></div>
+          <div id="pipeline" class="pipeline"></div>
+        </section>
+      </div>
+
+      <section class="widget prospects-widget" id="prospects">
+        <div class="widget-head">
+          <div><h2>Prospects</h2><p id="prospectCount">&nbsp;</p></div>
+          <button type="button" id="exportCsv" class="btn btn-sm"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 21h16"/></svg> Export CSV</button>
+        </div>
+        <div class="scout-filters">
+          <input type="search" id="fSearch" placeholder="Search name, club or district" aria-label="Search players">
+          <select id="fProvince" aria-label="Province"><option value="">All provinces</option><option value="Kigali City">Kigali City</option><option value="Northern">Northern</option><option value="Southern">Southern</option><option value="Eastern">Eastern</option><option value="Western">Western</option></select>
+          <select id="fGender" aria-label="Gender"><option value="">Girls &amp; boys</option><option value="F">Girls</option><option value="M">Boys</option></select>
+          <select id="fAge" aria-label="Age group"><option value="">All ages</option><option>U14</option><option>U16</option><option>U18</option><option>U20</option><option>Senior</option></select>
+          <select id="fPosition" aria-label="Position"><option value="">All positions</option><option value="Point Guard">Point Guard</option><option value="Shooting Guard">Shooting Guard</option><option value="Small Forward">Small Forward</option><option value="Power Forward">Power Forward</option><option value="Center">Center</option></select>
+          <select id="fTrust" aria-label="Verification"><option value="">Any status</option><option value="verified">Verified only</option><option value="unverified">Not verified</option><option value="issues">Overstated or flagged</option></select>
+          <label class="check"><input type="checkbox" id="fShortlist"> <span>Shortlist only</span></label>
+        </div>
+        <div class="table-wrap">
+          <table class="prospects" id="prospectTable">
+            <thead><tr><th></th><th>Player</th><th>Age</th><th>Position</th><th>Province</th><th>Club</th><th>Claimed</th><th class="num">Verified</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <dialog id="playerDialog" class="player-dialog" aria-label="Player passport">
+        <div id="dialogCard"></div>
+        <div id="dialogVerify" class="dialog-verify"></div>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-ghost" id="dialogShortlist">Add to shortlist</button>
+          <form method="dialog"><button class="btn">Close</button></form>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="app-footer">
+      <span>&copy; <span data-year>2026</span> Impano · Every talent, seen.</span>
+      <span><a href="https://www.linkedin.com/in/ituze-liza/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="App navigation">
+    <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+    <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+    <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+    <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+    <a href="scout.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

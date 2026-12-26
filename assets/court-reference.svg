@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" role="img" aria-label="Basketball court">
+  <defs>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#efd3a5"/>
+      <stop offset="50%" stop-color="#e9c794"/>
+      <stop offset="100%" stop-color="#efd3a5"/>
+    </linearGradient>
+    <pattern id="planks" width="70" height="26" patternUnits="userSpaceOnUse">
+      <rect width="70" height="26" fill="none"/>
+      <rect x="0" y="0" width="70" height="13" fill="#ffffff" opacity="0.08"/>
+      <rect x="0" y="13" width="70" height="13" fill="#000000" opacity="0.03"/>
+      <rect x="34" y="0" width="2" height="26" fill="#000000" opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="940" height="500" fill="#d7d7d9"/>
+  <rect x="24" y="24" width="892" height="452" fill="url(#wood)"/>
+  <rect x="24" y="24" width="892" height="452" fill="url(#planks)"/>
+
+  <g fill="none" stroke="#5a3414" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="24" width="892" height="452"/>
+    <line x1="470" y1="24" x2="470" y2="476"/>
+    <circle cx="470" cy="250" r="58"/>
+
+    <rect x="24" y="145" width="186" height="210" fill="#e3a85f" stroke="#5a3414"/>
+    <rect x="730" y="145" width="186" height="210" fill="#e3a85f" stroke="#5a3414"/>
+
+    <line x1="48" y1="212" x2="48" y2="288"/>
+    <line x1="892" y1="212" x2="892" y2="288"/>
+    <circle cx="66" cy="250" r="12"/>
+    <circle cx="874" cy="250" r="12"/>
+
+    <path d="M 210 182 A 58 58 0 0 1 210 318"/>
+    <path d="M 730 182 A 58 58 0 0 0 730 318"/>
+
+    <line x1="24" y1="56" x2="120" y2="56"/>
+    <line x1="24" y1="444" x2="120" y2="444"/>
+    <path d="M 120 56 A 178 178 0 0 1 120 444"/>
+
+    <line x1="916" y1="56" x2="820" y2="56"/>
+    <line x1="916" y1="444" x2="820" y2="444"/>
+    <path d="M 820 56 A 178 178 0 0 0 820 444"/>
+  </g>
+
+  <g fill="none" stroke="#5a3414" stroke-width="4" stroke-dasharray="14 12">
+    <path d="M 140 182 A 72 72 0 0 0 140 318"/>
+    <path d="M 800 182 A 72 72 0 0 1 800 318"/>
+  </g>
+
+  <g stroke="#5a3414" stroke-width="4">
+    <line x1="90" y1="145" x2="90" y2="138"/>
+    <line x1="126" y1="145" x2="126" y2="138"/>
+    <line x1="162" y1="145" x2="162" y2="138"/>
+    <line x1="90" y1="355" x2="90" y2="362"/>
+    <line x1="126" y1="355" x2="126" y2="362"/>
+    <line x1="162" y1="355" x2="162" y2="362"/>
+
+    <line x1="850" y1="145" x2="850" y2="138"/>
+    <line x1="814" y1="145" x2="814" y2="138"/>
+    <line x1="778" y1="145" x2="778" y2="138"/>
+    <line x1="850" y1="355" x2="850" y2="362"/>
+    <line x1="814" y1="355" x2="814" y2="362"/>
+    <line x1="778" y1="355" x2="778" y2="362"/>
+
+    <line x1="330" y1="24" x2="330" y2="38"/>
+    <line x1="610" y1="24" x2="610" y2="38"/>
+    <line x1="330" y1="476" x2="330" y2="462"/>
+    <line x1="610" y1="476" x2="610" y2="462"/>
+  </g>
+</svg>

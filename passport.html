@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Impano | Player Passport</title>
+  <meta name="description" content="Your basketball ID: profile, Impano Combine results, Impano Score and progress, ready to share with coaches and scouts.">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Impano">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Sidebar">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="38" height="38"><div><strong>Impano</strong><small>Basketball talent passport</small></div></a>
+    <div>
+      <p class="side-label">Menu</p>
+      <nav class="side-nav" aria-label="Main">
+        <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+        <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+        <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+        <a href="passport.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+        <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent Map</span></a>
+        <a href="account.html" data-hub-link><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><path d="M13 10 21 5v5h-6"/><path d="M9 14h.01"/></svg><span>Coaches</span></a>
+        <a href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Why Impano</span></a>
+      </nav>
+    </div>
+    <div class="side-spacer"></div>
+    <div class="side-promo" data-guest-only>
+      <strong>Get seen.</strong>
+      <p>Create your free Player Passport and run the Impano Combine.</p>
+      <a class="btn" href="passport.html">Create passport</a>
+    </div>
+    <a class="side-user" href="account.html" data-hub-link>
+      <span class="avatar" data-user-initials>?</span>
+      <div><strong data-user-name>Guest player</strong><small data-user-sub>Sign in to book coaches</small></div>
+    </a>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <a href="index.html" aria-label="Home"><img class="topbar-mark" src="assets/favicon.svg" alt="" width="36" height="36"></a>
+      <div class="topbar-title">
+        <h1>Player Passport</h1>
+        <p>Your basketball ID, saved on this device.</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="chip chip-streak" title="Days in a row you've trained"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-6.3-4-8-.3 2.2-1.4 3.6-3 4 .5-3.3-1-6.5-4-9 0 4-5 6.5-5 13 0 4.2 4 7 9 7z"/></svg><b data-streak>1</b><span>day streak</span></span>
+        <a class="avatar" href="account.html" data-hub-link data-user-initials aria-label="Your account">?</a>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="grid">
+        <section class="span-5 passport-col" aria-label="Your passport card">
+          <div id="passportCard"></div>
+          <div class="passport-share">
+            <a class="btn btn-orange" id="shareWhatsApp" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-1.9-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-1.9z"/></svg> Share on WhatsApp</a>
+            <button type="button" class="btn btn-ghost" id="copyPassportLink"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy link</button>
+          </div>
+          <p class="muted share-note">The link carries your card, so a coach or scout can open it on any phone with no account.</p>
+        </section>
+
+        <section class="widget span-7" id="edit">
+          <div class="widget-head"><div><h2>Passport details</h2><p>Only what a coach or scout needs. Nothing leaves this phone until you share it.</p></div></div>
+          <form id="passportForm" class="dashboard-form passport-form" novalidate>
+            <div class="form-grid">
+              <label>Full name <input name="name" required autocomplete="name" placeholder="e.g. Aline Uwase"></label>
+              <label>Gender
+                <select name="gender" required><option value="" disabled selected>Choose</option><option value="F">Female</option><option value="M">Male</option></select>
+              </label>
+              <label>Year of birth <input name="birthYear" type="number" inputmode="numeric" min="1985" max="2022" required placeholder="2009"></label>
+              <label>Height (cm) <input name="height" type="number" inputmode="numeric" min="110" max="230" placeholder="175"></label>
+              <label>Province
+                <select name="province" id="provinceSelect" required><option value="" disabled selected>Choose</option><option value="Kigali City">Kigali City</option><option value="Northern">Northern</option><option value="Southern">Southern</option><option value="Eastern">Eastern</option><option value="Western">Western</option></select>
+              </label>
+              <label>District
+                <select name="district" id="districtSelect" required><option value="" disabled selected>Choose a province first</option></select>
+              </label>
+              <label>Club or school <input name="club" placeholder="e.g. Rafiki Club"></label>
+              <label>Main position
+                <select name="position"><option value="">Not sure yet</option><option value="Point Guard">Point Guard</option><option value="Shooting Guard">Shooting Guard</option><option value="Small Forward">Small Forward</option><option value="Power Forward">Power Forward</option><option value="Center">Center</option></select>
+              </label>
+              <label>Strong hand
+                <select name="hand"><option value="Right">Right</option><option value="Left">Left</option><option value="Both">Both</option></select>
+              </label>
+            </div>
+            <label class="check"><input type="checkbox" name="listed"> <span>List me on the Talent Map so coaches and scouts can find me.</span></label>
+            <label class="check" id="guardianRow"><input type="checkbox" name="guardian"> <span>A parent or guardian agrees. Required to be listed if you are under 18.</span></label>
+            <button type="submit" class="btn btn-orange">Save passport <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p id="passportMessage" class="dashboard-note" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+
+      <div class="grid">
+        <section class="widget span-8">
+          <div class="widget-head">
+            <div><h2>Combine results</h2><p id="combineSub">Run the Impano Combine to fill this in.</p></div>
+            <a class="link-more" href="training.html#combine">Run combine <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div id="combineResults" class="combine-results"></div>
+        </section>
+
+        <section class="widget span-4">
+          <div class="widget-head"><h2>Your path</h2><span class="label" id="pathCount">0 / 3</span></div>
+          <ul class="checklist" id="pathChecklist">
+            <li data-step="passport"><a href="passport.html#edit"><i></i>Create your passport<small>Passport</small></a></li>
+            <li data-step="combine"><a href="training.html#combine"><i></i>Run the Impano Combine<small>Train</small></a></li>
+            <li data-step="quiz"><a href="training.html#quiz"><i></i>Find your position<small>Train</small></a></li>
+          </ul>
+          <div class="mini-facts">
+            <div><span class="label">Position match</span><p id="dashQuiz">Not completed yet.</p></div>
+            <div><span class="label">Game IQ</span><p id="dashScenario">0 correct answers.</p></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="grid">
+        <section class="widget span-6 chart-wrap" aria-label="Self-rated skills">
+          <div class="widget-head">
+            <div><h2>Self-rated skills</h2><p id="dashAssessment">How you see your own game.</p></div>
+            <a class="link-more" href="training.html#assess">Update <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="chart-row"><span>Shooting</span><div class="bar-track"><div class="bar-fill dash-bar-fill" data-skill="Shooting"></div></div><strong class="bar-value dash-bar-value" data-value="Shooting">3</strong></div>
+          <div class="chart-row"><span>Dribbling</span><div class="bar-track"><div class="bar-fill dash-bar-fill" data-skill="Dribbling"></div></div><strong class="bar-value dash-bar-value" data-value="Dribbling">3</strong></div>
+          <div class="chart-row"><span>Passing</span><div class="bar-track"><div class="bar-fill dash-bar-fill" data-skill="Passing"></div></div><strong class="bar-value dash-bar-value" data-value="Passing">3</strong></div>
+          <div class="chart-row"><span>Defense</span><div class="bar-track"><div class="bar-fill dash-bar-fill" data-skill="Defense"></div></div><strong class="bar-value dash-bar-value" data-value="Defense">3</strong></div>
+        </section>
+        <section class="widget span-6">
+          <div class="widget-head"><h2>This week</h2><span class="label" id="weekLabel"></span></div>
+          <div class="week" id="weekStrip"></div>
+          <p class="muted" style="margin-top:1rem;font-size:.88rem">Train on different days to build your streak. Scouts look for players who keep showing up.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>&copy; <span data-year>2026</span> Impano · Every talent, seen.</span>
+      <span><a href="https://www.linkedin.com/in/ituze-liza/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="App navigation">
+    <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+    <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+    <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+    <a href="passport.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+    <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

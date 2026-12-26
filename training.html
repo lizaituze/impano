@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Impano | Train</title>
+  <meta name="description" content="Rate your basketball skills, find your best position and practice real game decisions.">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Impano">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Sidebar">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="38" height="38"><div><strong>Impano</strong><small>Basketball talent passport</small></div></a>
+    <div>
+      <p class="side-label">Menu</p>
+      <nav class="side-nav" aria-label="Main">
+        <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+        <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+        <a href="training.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+        <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+        <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent Map</span></a>
+        <a href="account.html" data-hub-link><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><path d="M13 10 21 5v5h-6"/><path d="M9 14h.01"/></svg><span>Coaches</span></a>
+        <a href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Why Impano</span></a>
+      </nav>
+    </div>
+    <div class="side-spacer"></div>
+    <div class="side-promo" data-guest-only>
+      <strong>Get seen.</strong>
+      <p>Create your free Player Passport and run the Impano Combine.</p>
+      <a class="btn" href="passport.html">Create passport</a>
+    </div>
+    <a class="side-user" href="account.html" data-hub-link>
+      <span class="avatar" data-user-initials>?</span>
+      <div><strong data-user-name>Guest player</strong><small data-user-sub>Sign in to book coaches</small></div>
+    </a>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <a href="index.html" aria-label="Home"><img class="topbar-mark" src="assets/favicon.svg" alt="" width="36" height="36"></a>
+      <div class="topbar-title">
+        <h1>Train</h1>
+        <p>Test yourself, find your position, read the game.</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="chip chip-streak" title="Days in a row you've trained"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-6.3-4-8-.3 2.2-1.4 3.6-3 4 .5-3.3-1-6.5-4-9 0 4-5 6.5-5 13 0 4.2 4 7 9 7z"/></svg><b data-streak>1</b><span>day streak</span></span>
+        <a class="avatar" href="account.html" data-hub-link data-user-initials aria-label="Your account">?</a>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="tabs" role="tablist" data-tabs>
+        <button type="button" role="tab" data-tab="combine"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Combine</button>
+        <button type="button" role="tab" data-tab="assess"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>Self-rating</button>
+        <button type="button" role="tab" data-tab="quiz"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></svg>Position</button>
+        <button type="button" role="tab" data-tab="scenarios"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></svg>Scenarios</button>
+      </div>
+
+      <section data-panel="combine" aria-label="Impano Combine">
+        <div class="grid">
+          <div class="widget span-7">
+            <div class="widget-head">
+              <div><h2>Impano Combine</h2><p>Six standard tests. Same rules on every court, so scores are fair from Kigali to Rusizi.</p></div>
+            </div>
+            <form id="combineForm" class="combine-form" novalidate>
+              <div id="combineFields" class="combine-fields"></div>
+              <div class="btn-row">
+                <button type="submit" class="btn btn-orange">Calculate my Impano Score <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                <span class="muted" id="combineAgeNote"></span>
+              </div>
+            </form>
+          </div>
+
+          <div class="span-5 stack">
+            <section class="widget stopwatch" aria-label="Stopwatch">
+              <div class="widget-head"><h2>Stopwatch</h2><span class="label" id="swTarget">Timing: nothing yet</span></div>
+              <output id="swDisplay" class="sw-display">0.00</output>
+              <div class="btn-row">
+                <button type="button" class="btn btn-orange" id="swStart">Start</button>
+                <button type="button" class="btn btn-ghost" id="swReset">Reset</button>
+              </div>
+              <p class="muted sw-hint">Tap the timer icon on a timed test, then Start. Stop drops the time straight into that test.</p>
+            </section>
+            <section class="widget combine-output" id="combineOutput" aria-live="polite">
+              <span class="label">Your result</span>
+              <p class="muted">Fill in the six tests and calculate. Missing a test? Leave it empty, and your score uses the rest.</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="assess" aria-label="Self-assessment" class="hidden">
+        <div class="grid">
+          <div class="widget span-7">
+            <div class="widget-head">
+              <div><h2>Rate your skills</h2><p>1 means brand new, 5 means confident. Everything updates instantly.</p></div>
+            </div>
+            <form id="assessmentForm" class="assessment-form" novalidate>
+              <fieldset class="skill-rate">
+                <legend><span class="tone "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>Shooting</legend>
+                <div class="rating">
+                  <label><input type="radio" name="Shooting" value="1" aria-label="Shooting 1 of 5"><span>1</span></label>
+                  <label><input type="radio" name="Shooting" value="2" aria-label="Shooting 2 of 5"><span>2</span></label>
+                  <label><input type="radio" name="Shooting" value="3" checked aria-label="Shooting 3 of 5"><span>3</span></label>
+                  <label><input type="radio" name="Shooting" value="4" aria-label="Shooting 4 of 5"><span>4</span></label>
+                  <label><input type="radio" name="Shooting" value="5" aria-label="Shooting 5 of 5"><span>5</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="skill-rate">
+                <legend><span class="tone tone-blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 4.9a10 10 0 0 1 0 14.2M19 4.9a10 10 0 0 0 0 14.2"/></svg></span>Dribbling</legend>
+                <div class="rating">
+                  <label><input type="radio" name="Dribbling" value="1" aria-label="Dribbling 1 of 5"><span>1</span></label>
+                  <label><input type="radio" name="Dribbling" value="2" aria-label="Dribbling 2 of 5"><span>2</span></label>
+                  <label><input type="radio" name="Dribbling" value="3" checked aria-label="Dribbling 3 of 5"><span>3</span></label>
+                  <label><input type="radio" name="Dribbling" value="4" aria-label="Dribbling 4 of 5"><span>4</span></label>
+                  <label><input type="radio" name="Dribbling" value="5" aria-label="Dribbling 5 of 5"><span>5</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="skill-rate">
+                <legend><span class="tone tone-green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg></span>Passing</legend>
+                <div class="rating">
+                  <label><input type="radio" name="Passing" value="1" aria-label="Passing 1 of 5"><span>1</span></label>
+                  <label><input type="radio" name="Passing" value="2" aria-label="Passing 2 of 5"><span>2</span></label>
+                  <label><input type="radio" name="Passing" value="3" checked aria-label="Passing 3 of 5"><span>3</span></label>
+                  <label><input type="radio" name="Passing" value="4" aria-label="Passing 4 of 5"><span>4</span></label>
+                  <label><input type="radio" name="Passing" value="5" aria-label="Passing 5 of 5"><span>5</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="skill-rate">
+                <legend><span class="tone tone-ink"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>Defense</legend>
+                <div class="rating">
+                  <label><input type="radio" name="Defense" value="1" aria-label="Defense 1 of 5"><span>1</span></label>
+                  <label><input type="radio" name="Defense" value="2" aria-label="Defense 2 of 5"><span>2</span></label>
+                  <label><input type="radio" name="Defense" value="3" checked aria-label="Defense 3 of 5"><span>3</span></label>
+                  <label><input type="radio" name="Defense" value="4" aria-label="Defense 4 of 5"><span>4</span></label>
+                  <label><input type="radio" name="Defense" value="5" aria-label="Defense 5 of 5"><span>5</span></label>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+          <div class="span-5 stack">
+            <div class="widget chart-wrap" aria-label="Performance chart">
+              <div class="widget-head"><h2>Your skill chart</h2><span class="label">Out of 5</span></div>
+            <div class="chart-row"><span>Shooting</span><div class="bar-track"><div class="bar-fill" data-skill="Shooting"></div></div><strong class="bar-value" data-value="Shooting">3</strong></div>
+            <div class="chart-row"><span>Dribbling</span><div class="bar-track"><div class="bar-fill" data-skill="Dribbling"></div></div><strong class="bar-value" data-value="Dribbling">3</strong></div>
+            <div class="chart-row"><span>Passing</span><div class="bar-track"><div class="bar-fill" data-skill="Passing"></div></div><strong class="bar-value" data-value="Passing">3</strong></div>
+            <div class="chart-row"><span>Defense</span><div class="bar-track"><div class="bar-fill" data-skill="Defense"></div></div><strong class="bar-value" data-value="Defense">3</strong></div>
+            </div>
+            <div id="assessmentSummary" class="widget summary-panel" aria-live="polite">
+              <h3>Your Summary</h3>
+              <p>Tap a rating to see your strongest area and what to work on next.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="quiz" class="hidden" aria-label="Position quiz">
+        <div class="grid">
+          <div class="widget span-8 quiz-card">
+            <div class="quiz-top">
+              <span class="quiz-step" id="quizStep">Question 1 of 5</span>
+              <div class="progress" aria-hidden="true"><i id="quizProgress"></i></div>
+            </div>
+            <div id="quizQuestionArea">
+              <h3 id="quizQuestion">Question text</h3>
+              <div id="quizAnswers" class="btn-grid"></div>
+            </div>
+            <div id="quizResult" class="result-panel hidden" aria-live="polite">
+              <span class="label">Your recommended position</span>
+              <h3 class="sr-only">Your Recommended Position</h3>
+              <p id="quizResultTitle" class="highlight"></p>
+              <p id="quizResultReason"></p>
+              <div class="btn-row" style="margin-top:1rem">
+                <button id="quizReset" class="btn btn-secondary">Try again</button>
+                <a class="btn" href="basics.html#positions">Learn this position <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="widget span-4">
+            <div class="widget-head"><h2>The five positions</h2></div>
+            <div class="checklist-plain" style="display:grid;gap:.5rem">
+              <a class="coach-level" href="basics.html#pos-1" style="justify-content:space-between;padding:.55rem .7rem;border-radius:12px;background:var(--panel-2);border:1px solid var(--line)"><span><b style="color:var(--ink)">1</b>&nbsp; Point Guard</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a>
+              <a class="coach-level" href="basics.html#pos-2" style="justify-content:space-between;padding:.55rem .7rem;border-radius:12px;background:var(--panel-2);border:1px solid var(--line)"><span><b style="color:var(--ink)">2</b>&nbsp; Shooting Guard</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a>
+              <a class="coach-level" href="basics.html#pos-3" style="justify-content:space-between;padding:.55rem .7rem;border-radius:12px;background:var(--panel-2);border:1px solid var(--line)"><span><b style="color:var(--ink)">3</b>&nbsp; Small Forward</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a>
+              <a class="coach-level" href="basics.html#pos-4" style="justify-content:space-between;padding:.55rem .7rem;border-radius:12px;background:var(--panel-2);border:1px solid var(--line)"><span><b style="color:var(--ink)">4</b>&nbsp; Power Forward</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a>
+              <a class="coach-level" href="basics.html#pos-5" style="justify-content:space-between;padding:.55rem .7rem;border-radius:12px;background:var(--panel-2);border:1px solid var(--line)"><span><b style="color:var(--ink)">5</b>&nbsp; Center</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="scenarios" class="hidden" aria-label="Game scenarios">
+        <div class="widget quiz-card">
+          <div class="quiz-top">
+            <span class="quiz-step" id="scenarioStep">Scenario 1</span>
+            <p class="score-line">Score <strong id="scenarioScore">0</strong> / <span id="scenarioTotal">0</span></p>
+          </div>
+          <div class="scenario-layout">
+            <div>
+              <h3 id="scenarioQuestion">Scenario question</h3>
+              <div id="scenarioChoices" class="btn-grid"></div>
+              <p id="scenarioFeedback" class="feedback" aria-live="polite"></p>
+              <button id="nextScenario" class="btn" disabled>Next scenario <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <aside class="court-card" aria-label="Scenario court chart">
+              <h4 id="scenarioChartTitle">Court View</h4>
+              <svg id="courtSvg" viewBox="0 0 940 500" role="img" aria-labelledby="scenarioChartTitle">
+                <defs>
+                  <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+                    <path d="M0,0 L0,8 L8,4 z" fill="#1f2b47"></path>
+                  </marker>
+                </defs>
+                <image href="assets/court-reference.svg" x="0" y="0" width="940" height="500" preserveAspectRatio="xMidYMid meet"></image>
+                <rect x="730" y="120" width="170" height="260" rx="8" class="zone-overlay" id="zonePaint"></rect>
+                <polygon points="470,28 748,28 748,178 470,178" class="zone-overlay" id="zoneWingLeft"></polygon>
+                <polygon points="470,322 748,322 748,472 470,472" class="zone-overlay" id="zoneWingRight"></polygon>
+                <rect x="402" y="154" width="146" height="192" rx="8" class="zone-overlay" id="zoneTop"></rect>
+                <rect x="24" y="24" width="410" height="452" rx="20" class="zone-overlay" id="zoneBackcourt"></rect>
+                <line id="actionLine" x1="470" y1="303" x2="470" y2="245" class="action-line"></line>
+                <circle id="courtBall" cx="470" cy="303" r="13" class="chart-ball"></circle>
+                <circle id="courtTeammate" cx="338" cy="261" r="11" class="chart-teammate"></circle>
+                <circle id="courtDefender" cx="480" cy="261" r="11" class="chart-defender"></circle>
+                <circle id="courtTarget" cx="470" cy="245" r="11" class="chart-target"></circle>
+              </svg>
+              <div class="court-legend">
+                <span><i style="background:var(--orange)"></i>Ball</span>
+                <span><i style="background:var(--ink)"></i>Teammate</span>
+                <span><i style="background:#9a9da4"></i>Defender</span>
+                <span><i style="background:#fff;border:3px solid var(--orange)"></i>Best spot</span>
+              </div>
+              <p id="scenarioChartHint" class="court-hint">The chart updates to show positions and best action.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>&copy; <span data-year>2026</span> Impano · Every talent, seen.</span>
+      <span><a href="https://www.linkedin.com/in/ituze-liza/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="App navigation">
+    <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+    <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+    <a href="training.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+    <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+    <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Impano | Today</title>
+  <meta name="description" content="Learn basketball step by step: positions, core skills, a position quiz, game scenarios, progress tracking and coach booking.">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Impano">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Sidebar">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="38" height="38"><div><strong>Impano</strong><small>Basketball talent passport</small></div></a>
+    <div>
+      <p class="side-label">Menu</p>
+      <nav class="side-nav" aria-label="Main">
+        <a href="index.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+        <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+        <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+        <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+        <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent Map</span></a>
+        <a href="account.html" data-hub-link><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><path d="M13 10 21 5v5h-6"/><path d="M9 14h.01"/></svg><span>Coaches</span></a>
+        <a href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Why Impano</span></a>
+      </nav>
+    </div>
+    <div class="side-spacer"></div>
+    <div class="side-promo" data-guest-only>
+      <strong>Get seen.</strong>
+      <p>Create your free Player Passport and run the Impano Combine.</p>
+      <a class="btn" href="passport.html">Create passport</a>
+    </div>
+    <a class="side-user" href="account.html" data-hub-link>
+      <span class="avatar" data-user-initials>?</span>
+      <div><strong data-user-name>Guest player</strong><small data-user-sub>Sign in to book coaches</small></div>
+    </a>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <a href="index.html" aria-label="Home"><img class="topbar-mark" src="assets/favicon.svg" alt="" width="36" height="36"></a>
+      <div class="topbar-title">
+        <h1 id="greeting">Welcome, Player</h1>
+        <p>Here's your training for today.</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="chip chip-streak" title="Days in a row you've trained"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-6.3-4-8-.3 2.2-1.4 3.6-3 4 .5-3.3-1-6.5-4-9 0 4-5 6.5-5 13 0 4.2 4 7 9 7z"/></svg><b data-streak>1</b><span>day streak</span></span>
+        <a class="avatar" href="account.html" data-hub-link data-user-initials aria-label="Your account">?</a>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="grid">
+        <section class="next-up span-8 today-hero" aria-labelledby="nextUpTitle">
+          <svg class="next-up-court" viewBox="0 0 300 280" aria-hidden="true">
+              <rect x="4" y="4" width="292" height="272" rx="6" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <rect x="110" y="4" width="80" height="110" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <circle cx="150" cy="114" r="38" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <path d="M30 4V58A126 126 0 0 0 270 58V4" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <path d="M128 18h44" stroke="#ffffff" stroke-width="3"/>
+              <circle cx="150" cy="27" r="8" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <path d="M108 276a42 42 0 0 1 84 0" fill="none" stroke="#ffffff" stroke-width="3"/>
+              
+            </svg>
+          <div>
+            <span class="label">Next up</span>
+            <h2 id="nextUpTitle">Create your Player Passport</h2>
+            <p id="nextUpText">Your basketball ID: who you are, where you play and what you can do. Coaches and scouts all see the same card.</p>
+          </div>
+          <div class="next-up-foot">
+            <a class="btn btn-white" id="nextUpCta" href="passport.html#edit">Create passport <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <ol class="path" id="pathList" aria-label="Your path">
+              <li data-step="passport"><i></i>Passport</li>
+              <li data-step="combine"><i></i>Combine</li>
+              <li data-step="quiz"><i></i>Position</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="widget span-4 ring-widget">
+          <div class="widget-head">
+            <h2>Impano Score</h2>
+            <a class="link-more" href="passport.html">Passport <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="ring" id="dashRing">
+            <div class="ring-value"><strong id="dashRingValue">&mdash;</strong><small>Ready</small></div>
+          </div>
+          <p id="dashRingText">Run the Impano Combine to get your score.</p>
+        </section>
+      </div>
+
+      <section class="mission-banner" aria-label="Why Impano">
+        <div>
+          <span class="label">Why Impano</span>
+          <h2>Talent is everywhere in Rwanda. Impano makes it visible.</h2>
+          <p>One passport, one fair test, one map that federations can scout from, from Rubavu to Nyagatare.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-white" href="about.html">See the idea <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost-light" href="scout.html">Talent Map</a>
+        </div>
+      </section>
+
+      <section class="section-block" aria-label="Positions">
+      <div class="block-head">
+        <div><h2>The five positions</h2><p>Swipe through and find where you fit.</p></div>
+        <div class="rail-controls">
+          <a class="link-more" href="basics.html#positions">See all <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button type="button" class="icon-btn" data-rail-prev="posRail" aria-label="Scroll left"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button type="button" class="icon-btn" data-rail-next="posRail" aria-label="Scroll right"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+        </div>
+      </div>
+        <div class="rail" id="posRail">
+          <a class="pos-tile tile-orange" href="basics.html#pos-1">
+            <span class="num">1</span>
+            <svg class="mini-court" viewBox="0 0 300 280" aria-hidden="true">
+              <rect x="4" y="4" width="292" height="272" rx="6" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <rect x="110" y="4" width="80" height="110" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="114" r="38" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M30 4V58A126 126 0 0 0 270 58V4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M128 18h44" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="27" r="8" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M108 276a42 42 0 0 1 84 0" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <ellipse class="zone" cx="150" cy="214" rx="34" ry="28" style="fill:#ff5a1f"/><circle cx="150" cy="214" r="7" fill="#fff" stroke="#fff" stroke-width="2.5"/>
+            </svg>
+            <span class="tile-tag">Guard</span>
+            <h3>Point Guard</h3>
+            <p>Runs the offense</p>
+          </a>
+          <a class="pos-tile tile-blue" href="basics.html#pos-2">
+            <span class="num">2</span>
+            <svg class="mini-court" viewBox="0 0 300 280" aria-hidden="true">
+              <rect x="4" y="4" width="292" height="272" rx="6" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <rect x="110" y="4" width="80" height="110" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="114" r="38" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M30 4V58A126 126 0 0 0 270 58V4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M128 18h44" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="27" r="8" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M108 276a42 42 0 0 1 84 0" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <ellipse class="zone" cx="252" cy="160" rx="34" ry="28" style="fill:#ff5a1f"/><circle cx="252" cy="160" r="7" fill="#fff" stroke="#fff" stroke-width="2.5"/>
+            </svg>
+            <span class="tile-tag">Guard</span>
+            <h3>Shooting Guard</h3>
+            <p>Scores from outside</p>
+          </a>
+          <a class="pos-tile tile-ink" href="basics.html#pos-3">
+            <span class="num">3</span>
+            <svg class="mini-court" viewBox="0 0 300 280" aria-hidden="true">
+              <rect x="4" y="4" width="292" height="272" rx="6" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <rect x="110" y="4" width="80" height="110" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="114" r="38" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M30 4V58A126 126 0 0 0 270 58V4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M128 18h44" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="27" r="8" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M108 276a42 42 0 0 1 84 0" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <ellipse class="zone" cx="48" cy="160" rx="34" ry="28" style="fill:#ff5a1f"/><circle cx="48" cy="160" r="7" fill="#fff" stroke="#fff" stroke-width="2.5"/>
+            </svg>
+            <span class="tile-tag">Wing</span>
+            <h3>Small Forward</h3>
+            <p>Does a bit of everything</p>
+          </a>
+          <a class="pos-tile tile-green" href="basics.html#pos-4">
+            <span class="num">4</span>
+            <svg class="mini-court" viewBox="0 0 300 280" aria-hidden="true">
+              <rect x="4" y="4" width="292" height="272" rx="6" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <rect x="110" y="4" width="80" height="110" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="114" r="38" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M30 4V58A126 126 0 0 0 270 58V4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M128 18h44" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="27" r="8" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M108 276a42 42 0 0 1 84 0" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <ellipse class="zone" cx="82" cy="92" rx="34" ry="28" style="fill:#ff5a1f"/><circle cx="82" cy="92" r="7" fill="#fff" stroke="#fff" stroke-width="2.5"/>
+            </svg>
+            <span class="tile-tag">Big</span>
+            <h3>Power Forward</h3>
+            <p>Strong near the basket</p>
+          </a>
+          <a class="pos-tile tile-yellow" href="basics.html#pos-5">
+            <span class="num">5</span>
+            <svg class="mini-court" viewBox="0 0 300 280" aria-hidden="true">
+              <rect x="4" y="4" width="292" height="272" rx="6" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <rect x="110" y="4" width="80" height="110" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="114" r="38" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M30 4V58A126 126 0 0 0 270 58V4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M128 18h44" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <circle cx="150" cy="27" r="8" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <path d="M108 276a42 42 0 0 1 84 0" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+              <ellipse class="zone" cx="150" cy="66" rx="34" ry="28" style="fill:#ff5a1f"/><circle cx="150" cy="66" r="7" fill="#fff" stroke="#fff" stroke-width="2.5"/>
+            </svg>
+            <span class="tile-tag">Big</span>
+            <h3>Center</h3>
+            <p>Protects the rim</p>
+          </a>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="widget span-4">
+          <div class="widget-head">
+            <h2>This week</h2>
+            <span class="label" id="weekLabel"></span>
+          </div>
+          <div class="week" id="weekStrip"></div>
+          <div class="stat-row">
+            <div class="stat"><strong data-streak>1</strong><span>Day streak</span></div>
+            <div class="stat"><strong id="statScenarios">0</strong><span>Plays read</span></div>
+            <div class="stat"><strong id="statPosition">&mdash;</strong><span>Position</span></div>
+          </div>
+        </section>
+
+        <section class="widget span-4 tip-widget">
+          <span class="label">Tip of the day</span>
+          <blockquote id="tipOfDay">Practice 20-30 minutes regularly instead of very long random sessions.</blockquote>
+          <small id="tipIndex">Tip 1 of 5</small>
+        </section>
+
+        <section class="widget span-4">
+          <span class="label">Coaching</span>
+          <h2 style="margin-top:.4rem">Train with a real coach</h2>
+          <div class="avatar-stack" aria-hidden="true">
+            <span class="avatar" data-portrait="Coach Eric Kamali">EK</span><span class="avatar" data-portrait="Coach Amina Niyonkuru">AN</span><span class="avatar" data-portrait="Coach Brian Uwizeyimana">BU</span><span class="avatar">+5</span>
+          </div>
+          <p class="muted" style="margin-bottom:1rem">8 coaches across 5 Kigali courts, from Cercle Sportif to Rafiki Club.</p>
+          <a class="btn btn-orange" href="account.html" data-hub-link>Book a session <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </section>
+      </div>
+
+      <section class="section-block" aria-label="Drills">
+      <div class="block-head">
+        <div><h2>Drills &amp; tools</h2><p>Short, focused sessions in the Training lab.</p></div>
+        <div class="rail-controls">
+          <button type="button" class="icon-btn" data-rail-prev="drillRail" aria-label="Scroll left"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button type="button" class="icon-btn" data-rail-next="drillRail" aria-label="Scroll right"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+        </div>
+      </div>
+        <div class="rail" id="drillRail">
+          <a class="drill-tile drill-feature" href="training.html#combine">
+            <span class="tone"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span>
+            <h3>Impano Combine</h3>
+            <p>Six standard tests. Your score against players your age across Rwanda.</p>
+            <span class="link-more">Start <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="drill-tile" href="training.html#assess">
+            <span class="tone "><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+            <h3>Shooting</h3>
+            <p>Keep your elbow in, eyes on the rim, and follow through with your wrist.</p>
+            <span class="link-more">Rate it <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="drill-tile" href="training.html#assess">
+            <span class="tone tone-blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 4.9a10 10 0 0 1 0 14.2M19 4.9a10 10 0 0 0 0 14.2"/></svg></span>
+            <h3>Dribbling</h3>
+            <p>Use fingertips, keep the ball low, and protect it with your body.</p>
+            <span class="link-more">Rate it <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="drill-tile" href="training.html#assess">
+            <span class="tone tone-green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg></span>
+            <h3>Passing</h3>
+            <p>Pass quickly and accurately. Good passes make scoring easier for everyone.</p>
+            <span class="link-more">Rate it <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="drill-tile" href="training.html#assess">
+            <span class="tone tone-ink"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>
+            <h3>Defense</h3>
+            <p>Stay low, move your feet, and keep your hands active without fouling.</p>
+            <span class="link-more">Rate it <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="drill-tile" href="training.html#quiz">
+            <span class="tone tone-yellow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></svg></span>
+            <h3>Position quiz</h3>
+            <p>Five questions to match your style to a position.</p>
+            <span class="link-more">Take quiz <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="drill-tile" href="training.html#scenarios">
+            <span class="tone"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></svg></span>
+            <h3>Game scenarios</h3>
+            <p>12 real situations. Read the court, make the call.</p>
+            <span class="link-more">Play <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="widget span-12 install-widget" id="install">
+          <span class="phone"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+          <div>
+            <h2>Put Impano on your phone</h2>
+            <p id="installHint">Open the browser menu and choose <strong>Add to Home Screen</strong>. It opens full-screen and works offline.</p>
+          </div>
+          <button type="button" id="installBtn" class="btn btn-white hidden"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Install app</button>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>&copy; <span data-year>2026</span> Impano · Every talent, seen.</span>
+      <span><a href="https://www.linkedin.com/in/ituze-liza/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="App navigation">
+    <a href="index.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+    <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+    <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+    <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+    <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

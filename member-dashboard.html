@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Impano | Coaches</title>
+  <meta name="description" content="Your private Player Hub: book coaches, record payments and see upcoming sessions.">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Impano">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Sidebar">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="38" height="38"><div><strong>Impano</strong><small>Basketball talent passport</small></div></a>
+    <div>
+      <p class="side-label">Menu</p>
+      <nav class="side-nav" aria-label="Main">
+        <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+        <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+        <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+        <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+        <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent Map</span></a>
+        <a href="account.html" data-hub-link class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><path d="M13 10 21 5v5h-6"/><path d="M9 14h.01"/></svg><span>Coaches</span></a>
+        <a href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Why Impano</span></a>
+      </nav>
+    </div>
+    <div class="side-spacer"></div>
+    <div class="side-promo" data-guest-only>
+      <strong>Get seen.</strong>
+      <p>Create your free Player Passport and run the Impano Combine.</p>
+      <a class="btn" href="passport.html">Create passport</a>
+    </div>
+    <a class="side-user" href="account.html" data-hub-link>
+      <span class="avatar" data-user-initials>?</span>
+      <div><strong data-user-name>Guest player</strong><small data-user-sub>Sign in to book coaches</small></div>
+    </a>
+  </aside>
+
+  <div class="app-main">
+    <header class="topbar">
+      <a href="index.html" aria-label="Home"><img class="topbar-mark" src="assets/favicon.svg" alt="" width="36" height="36"></a>
+      <div class="topbar-title">
+        <h1>Coaches</h1>
+        <p>Your private member area.</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="chip chip-streak" title="Days in a row you've trained"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-6.3-4-8-.3 2.2-1.4 3.6-3 4 .5-3.3-1-6.5-4-9 0 4-5 6.5-5 13 0 4.2 4 7 9 7z"/></svg><b data-streak>1</b><span>day streak</span></span>
+        <a class="avatar" href="account.html" data-hub-link data-user-initials aria-label="Your account">?</a>
+      </div>
+    </header>
+
+    <main class="page" id="memberDashboard">
+      <section class="member-hero">
+        <div>
+          <span class="label">Welcome back</span>
+          <h2>Hey, <span id="memberName">Player</span></h2>
+          <p>Book sessions, record payments and keep your training on schedule.</p>
+        </div>
+        <div class="member-plan">
+          <span class="label">Membership</span>
+          <strong id="memberPlan">15,000 RWF / month membership</strong>
+          <p id="memberProgress" style="color:#a7a9af">0 booked sessions</p>
+          <button type="button" id="memberLogoutBtn" class="btn btn-sm hero-logout"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Log out</button>
+        </div>
+      </section>
+
+      <div class="grid" style="margin-top:1rem">
+        <article class="widget span-4 dashboard-metric"><span class="tone"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></span><div><span>Plan</span><strong id="memberPlanCount">Monthly</strong></div></article>
+        <article class="widget span-4 dashboard-metric"><span class="tone tone-green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg></span><div><span>Payments</span><strong id="memberPaymentCount">0</strong></div></article>
+        <article class="widget span-4 dashboard-metric"><span class="tone tone-blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><path d="M13 10 21 5v5h-6"/><path d="M9 14h.01"/></svg></span><div><span>Coach links</span><strong id="memberCoachLinkCount">1</strong></div></article>
+      </div>
+
+      <div class="grid">
+        <section class="widget span-8">
+          <div class="widget-head">
+            <div><h2>Available coaches</h2><p>Pick a coach, choose a date and time, and you're on the court.</p></div>
+          </div>
+          <div id="coachGrid" class="coach-grid" aria-live="polite"></div>
+        </section>
+
+        <div class="span-4 stack">
+          <section class="widget">
+            <div class="widget-head"><div><h2>Make a payment</h2><p>Monthly membership: 15,000 RWF.</p></div></div>
+            <form id="paymentForm" class="dashboard-form">
+              <label>
+                Amount (RWF)
+                <input id="paymentAmount" type="number" min="15000" step="1000" value="15000" required inputmode="numeric">
+              </label>
+              <label>
+                Payment method
+                <select id="paymentMethod" required>
+                  <option value="" selected disabled>Choose a payment method</option>
+                  <option value="Mobile Money">Mobile Money</option>
+                  <option value="Airtel Money">Airtel Money</option>
+                  <option value="Bank Transfer">Bank Transfer</option>
+                  <option value="Card">Card</option>
+                </select>
+              </label>
+              <button type="submit" class="btn btn-orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg> Record payment</button>
+              <p id="paymentMessage" class="dashboard-note" aria-live="polite">15,000 RWF / month membership is the current plan.</p>
+            </form>
+          </section>
+
+          <section class="widget">
+            <div class="widget-head"><h2>Upcoming sessions</h2></div>
+            <ul id="upcomingSessions" class="dashboard-list" aria-live="polite"></ul>
+          </section>
+        </div>
+      </div>
+
+      <div class="grid">
+        <section class="widget span-12">
+          <div class="widget-head"><h2>Payment history</h2></div>
+          <ul id="memberPayments" class="dashboard-list" aria-live="polite"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>&copy; <span data-year>2026</span> Impano · Every talent, seen.</span>
+      <span><a href="https://www.linkedin.com/in/ituze-liza/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="App navigation">
+    <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg><span>Today</span></a>
+    <a href="basics.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+    <a href="training.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Train</span></a>
+    <a href="passport.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17c.7-1.7 2-2.6 3.5-2.6s2.8.9 3.5 2.6M15 10h3M15 14h3"/></svg><span>Passport</span></a>
+    <a href="scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Talent</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
